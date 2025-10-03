@@ -72,5 +72,10 @@ def resultat():
     info = video_info(lien)
     return render_template('resultat.html', lien=lien, info=info)
 
+
+@app.route('/chaine')
+def chaine():
+    return render_template('chaine.html')
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
